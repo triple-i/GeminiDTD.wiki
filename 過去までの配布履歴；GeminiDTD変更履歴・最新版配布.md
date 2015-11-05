@@ -14,7 +14,7 @@
 <p>referタグの属性formatを必須にし、なおかつref_textとpageの選択制へ調整。</p>
 <p>divタグ内が空要素をエラーとなるように調整。</p>
 </ul>
-<p><a href="http://www.gemini-project.net/DTD/GeminiDTD/20130327/Gemini.zip">DTDファイルダウンロード</a></p>
+<p>DTDファイルダウンロード</p>
 </li>
 <li style="margin-bottom:5px; border-bottom:1px; border-bottom-color:#000000;">
 <p>2013/05/02更新</p>
