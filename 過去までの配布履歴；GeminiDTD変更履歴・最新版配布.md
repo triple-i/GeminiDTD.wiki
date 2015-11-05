@@ -5,7 +5,7 @@
 <body>
 <h1>GeminiDTD変更履歴・最新版配布</h1>
 <ul type="disc" compact="compact">
-<li style="margin-bottom:5px; border-bottom:1px; border-bottom-color:#000000;">
+<li style="margin-bottom:20px; border-bottom:1px; border-bottom-color:#000000;">
 <p>2013/05/13更新</p>
 <ul type="square" compact="compact">
 <p>変更内容</p>
